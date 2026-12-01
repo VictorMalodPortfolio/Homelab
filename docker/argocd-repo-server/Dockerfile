@@ -6,7 +6,7 @@ ARG HELM_SECRETS_VERSION=4.7.10
 # renovate: datasource=github-releases depName=getsops/sops extractVersion=^v(?<version>.+)$
 ARG SOPS_VERSION=3.13.3
 # renovate: datasource=github-releases depName=FiloSottile/age extractVersion=^v(?<version>.+)$
-ARG AGE_VERSION=1.3.2
+ARG AGE_VERSION=1.4.0
 
 USER root
 
